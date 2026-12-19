@@ -1,0 +1,53 @@
+{
+  "head": "7acc88139631af1678dddb2abf7430c29135d26e",
+  "repo": "https://github.com/THUDM/slime",
+  "source": {
+    "slime/backends/megatron_utils/update_weight/hf_weight_iterator_direct.py": {
+      "sha256": "1e9015864a34a122885f9745798568ff9589d9d4cacd43e728e9d92bdb244504",
+      "names": [
+        "_get_megatron_full_params",
+        "pack_param_info_buckets"
+      ]
+    },
+    "slime/backends/megatron_utils/megatron_to_hf/qwen2.py": {
+      "sha256": "fb18f23241200815a3ef21ea9eba8dd303877af7286a31bb814857342f9a2804",
+      "names": [
+        "convert_qwen2_to_hf"
+      ]
+    },
+    "slime/backends/megatron_utils/megatron_to_hf/qwen3moe.py": {
+      "sha256": "59aef122cc8e193e69e8bc46b2a22fbb73daa28b5f5b9da06bb53a471dbbc5b9",
+      "names": [
+        "convert_qwen3moe_to_hf"
+      ]
+    },
+    "slime/backends/megatron_utils/hf_to_megatron/common.py": {
+      "sha256": "4ae7b010113addad2ec040463c6e2e3a4d01b3d0b018f8198aaab05ef17e3858",
+      "names": [
+        "_tensor_parallel_shard"
+      ]
+    },
+    "baseline:slime/backends/megatron_utils/update_weight/common.py": {
+      "sha256": "ede21bbccc3e1cdf87367db94c709986f2a33a9484182837a4d091265465bea7",
+      "names": [
+        "_merge_param_partitions",
+        "all_gather_param",
+        "all_gather_params_async"
+      ]
+    },
+    "candidate:slime/backends/megatron_utils/update_weight/common.py": {
+      "sha256": "bae1572daefb6992140ff62c5f4825ca3985addf8b4dcb8c674640ecf20d3fb7",
+      "names": [
+        "_gather_param_partitions",
+        "_merge_param_partitions",
+        "all_gather_param",
+        "all_gather_params_async"
+      ]
+    }
+  },
+  "files": {
+    "baseline.py": "411e0d5f0d67d85b99d40bccdfadb2cc5af9e35a065ba44c570d94e0fc4bd017",
+    "benchmark.py": "d4e52e132cfd73f89de699bf9c89ee04653bc32f20ff24cf772aaca9050e0c18",
+    "candidate.py": "cfa0d59f4076d2ded1b0fb09385ce309f9e962ba007c9c069c90abd33c0c9814"
+  }
+}
